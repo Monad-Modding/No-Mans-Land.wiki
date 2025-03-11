@@ -42,6 +42,6 @@ Most variant json files are structured like this:
 }
 ```
 
--# `biomes` is an optional holder set of biomes, without it the mob variant will be weighted in every biome
+Note: `biomes` is an optional holder set of biomes, without it the mob variant will be weighted in every biome
 
 However, this varies from type to type according to what textures are needed, refer to the source code for examples.
