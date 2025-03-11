@@ -39,7 +39,8 @@ Most variant json files are structured like this:
   "texture": "yourmodid:entity/mob_variants/variant",
   "weight": 1,
   "biomes": "#yourmodid:entity/biome_tag"
-}```
+}
+```
 
 -# `biomes` is an optional holder set of biomes, without it the mob variant will be weighted in every biome
 
