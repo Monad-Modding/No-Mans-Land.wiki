@@ -36,12 +36,10 @@ If you'd like to add new mob variants, you can add them through a datapack under
 Most variant json files are structured like this:
 ```json
 {
-  "texture": "yourmodid:entity/mob_variants/variant",
-  "weight": 1,
-  "biomes": "#yourmodid:entity/biome_tag"
+  "texture": "yourmodid:entity/mob_variants/variant", // The texture the mob will use, multiple textures are needed for some mobs
+  "weight": 1, // The weighted value of the mob variant if in a matching biome
+  "biomes": "#yourmodid:entity/biome_tag" // An optional holder set of biomes, without it the mob variant will be weighted in every biome
 }
 ```
-
-Note: `biomes` is an optional holder set of biomes, without it the mob variant will be weighted in every biome
 
 However, this varies from type to type according to what textures are needed, refer to the source code for examples.
