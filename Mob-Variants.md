@@ -8,9 +8,9 @@ Mob variants are quite self-explanatory. They're new data-driven variants for mo
 * Cod
 * Cow
 * Deer
-   * Antlers
-*  Base
-*  Pattern
+  * Antlers
+  * Base
+  * Pattern
 * Dolphin
 * Drowned
 * Fox
@@ -20,8 +20,8 @@ Mob variants are quite self-explanatory. They're new data-driven variants for mo
 * LLama
 * Mooshroom
 * Pig
-*  Base
-*  Overlay
+  * Base
+  * Overlay
 * Rabbit
 * Salmon
 * Sheep
