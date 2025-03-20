@@ -1,3 +1,3 @@
-Monster Anchor
-Tap
-Cauldrons
+* Monster Anchor
+* Tap
+* Cauldrons
