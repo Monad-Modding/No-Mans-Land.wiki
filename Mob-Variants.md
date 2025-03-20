@@ -1,47 +1,6 @@
-Mob variants are quite self-explanatory. They're new data-driven variants for mobs that spawn in certain biomes and change the texture location of the entity affected.
+No Man's Land depends on [Mixed Litter](https://modrinth.com/mod/mixed-litter), a library that allows the creation of variants for any mob. For more information, visit its [wiki](https://modrinth.com/mod/mixed-litter).
 
-### List of Mob Variant Types
-* Bee
-* Billhook Bass
-* Camel
-* Chicken
-* Cod
-* Cow
-* Deer
-  * Antlers
-  * Base
-  * Pattern
-* Dolphin
-* Drowned
-* Fox
-* Glow Squid
-* Goat
-* Husk
-* LLama
-* Mooshroom
-* Pig
-  * Base
-  * Overlay
-* Rabbit
-* Salmon
-* Sheep
-* Squid
-* Turtle
-* Zombie
+As such, we add variants for a lot of mobs with the addition of new variant types for our mobs.
 
-### For Developers:
-If you'd like to add new mob variants, you can add them through a datapack under `data/yourmodid/nomansland/mob_variants/variant_type/variant.json`
-`variant_type` being one of the above. Currently, you cannot add new variant types.
-
-Most variant json files are structured like this:
-```json
-{
-// The mob's new texture, multiple textures are needed for some mobs
-  "texture": "yourmodid:entity/mob_variants/variant",
-// The weighted value of the mob variant if in a matching biome
-  "weight": 1,
-// An optional holder set of biomes.
-  "biomes": "#yourmodid:entity/biome_tag"
-}
-```
-However, this varies from type to type according to what textures are needed, refer to the source code for examples. Also note that the mob variant will be weighted everywhere if `biomes` is not present.
+Currently, this is our list of variants:
+* River Dolphin
