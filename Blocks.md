@@ -2,3 +2,4 @@
 * Tap
 * Cauldrons
 * Extinguished Torches
+* Spike Trap
