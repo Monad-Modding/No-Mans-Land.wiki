@@ -8,9 +8,9 @@ Mob Variants and where they spawn are determined by set condition and biome tags
 
 ### Bee
 
-| Variant Type | Condition Tags                  | Biome Tags                                                                        |
-| ------------ | ------------------------------- | --------------------------------------------------------------------------------- |
-| Bumblebee    | `#nomansland:spawns_bumblebees` | `minecraft:flower_forest`, `minecraft:sunflower_plains`, `minecraft:cherry_grove` |
+| Variant Type | Biome Tags (contained in #nomansland:x) | Biomes                                                                            |
+| ------------ | --------------------------------------- | --------------------------------------------------------------------------------- |
+| Bumblebee    | `#nomansland:spawns_bumblebees`         | `minecraft:flower_forest`, `minecraft:sunflower_plains`, `minecraft:cherry_grove` |
 
 ### Chicken
 
