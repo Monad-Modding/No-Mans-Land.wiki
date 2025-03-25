@@ -8,7 +8,7 @@ Mob Variants and where they spawn are determined by set condition and biome tags
 
 ### Bee
 
-| Variant Type | Biome Tags (contained in #nomansland:x) | Biomes                                                                            |
+| Variant Type | Biome Tag                               | Biomes                                                                            |
 | ------------ | --------------------------------------- | --------------------------------------------------------------------------------- |
 | Bumblebee    | `#nomansland:spawns_bumblebees`         | `minecraft:flower_forest`, `minecraft:sunflower_plains`, `minecraft:cherry_grove` |
 
@@ -18,7 +18,7 @@ Mob Variants and where they spawn are determined by set condition and biome tags
 - Beige
 - Brown
 
-| Variant Type | Biome Tags (contained in #nomansland:x) | Biomes                       |
+| Variant Type | Biome Tag                               | Biomes                       |
 | ------------ | --------------------------------------- | ---------------------------- |
 | Black        | `#nomansland:spawns_black_chickens`     | `#c:is_spooky`               |
 | Wild         | `#nomansland:spawns_wild_chickens`      | `#c:is_jungle`, `#c:is_lush` |
