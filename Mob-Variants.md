@@ -18,7 +18,7 @@ Mob Variants and where they spawn are determined by set condition and biome tags
 - Beige
 - Brown
 
-| Variant Type | Condition Tags                      | Biome Tags                                                                    |
-| ------------ | ----------------------------------- | ----------------------------------------------------------------------------- |
-| Black        | `#nomansland:spawns_black_chickens` | `#c:is_spooky`                                                                |
-| Wild         | `#nomansland:spawns_wild_chickens`  | `#c:is_jungle`, `#c:is_lush`                                                  |
+| Variant Type | Biome Tags (contained in #nomansland:x) | Biomes                       |
+| ------------ | --------------------------------------- | ---------------------------- |
+| Black        | `#nomansland:spawns_black_chickens`     | `#c:is_spooky`               |
+| Wild         | `#nomansland:spawns_wild_chickens`      | `#c:is_jungle`, `#c:is_lush` |
