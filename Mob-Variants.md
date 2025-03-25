@@ -60,8 +60,8 @@ Deer variants work similarly to Horses in that each Deer is made up of a combina
 - Dark
 - Light
 #### Pattern Variant
-- None
-- White Nose
+- None (Weight 4)
+- White Nose (Weight 1)
 #### Antler Variant
 * Branchy
 * Curly
@@ -137,7 +137,7 @@ Deer variants work similarly to Horses in that each Deer is made up of a combina
 
 ### Turtle
 
-| Variant    | Biome Tag                             | Biomes                                                                                    |
-|------------|---------------------------------------|-------------------------------------------------------------------------------------------|
-| Loggerhead | #nomansland:spawns_loggerhead_turtles | `#c_is_aquatic_icy`, `#c:is_stony_shores`, `minecraft:ocean`, `minecraft:deep_cold_ocean` |
+| Variant    | Biome Tag                               | Biomes                                                                                    |
+|------------|-----------------------------------------|-------------------------------------------------------------------------------------------|
+| Loggerhead | `#nomansland:spawns_loggerhead_turtles` | `#c_is_aquatic_icy`, `#c:is_stony_shores`, `minecraft:ocean`, `minecraft:deep_cold_ocean` |
 
