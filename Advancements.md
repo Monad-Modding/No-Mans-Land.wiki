@@ -13,7 +13,7 @@ Triggers when collecting Resin or Maple Syrup that was farmed with a Tap and Cau
 Triggers when a mob is resurrected by a Monster Anchor, for that mob's killer.
 
 ### Get the Job Done
-Triggers when an Explosive breaks an ore block, for the Player that threw the projectile.
+Triggers when an Explosive breaks an ore block, for the Player that threw the Explosive.
 
 ### When Pigs Fly
 Triggers when a saddled pig ridden by the player falls a minimum of 40 blocks and survives. 
