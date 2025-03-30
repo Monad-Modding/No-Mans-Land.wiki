@@ -1,4 +1,4 @@
-No Man's Land introduces a number of new advancements to Minecraft. This page explains what they are, and how to acquire them. 
+No Man's Land introduces several new advancements to Minecraft. This page explains what they are and how to acquire them. 
 
 ### Blue Hum
 Find an Ancient City.
