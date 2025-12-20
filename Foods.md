@@ -5,6 +5,8 @@ Blahblah blah Food!
 List of all base ingredients!
 
 
+***
+
 **Frog Leg:** Frogs drop 1-2 frog legs on death. Can be cooked to get cooked frog legs.
 - Gives 2 hunger points
 - Gives 1 point of saturation
