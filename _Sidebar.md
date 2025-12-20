@@ -3,6 +3,7 @@
 ## New Mechanics
 * [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 * [New Path Types](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Path-Types)
+* [Fruit Trees](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Fruit-Trees)
 
 ## Blocks & Items
 * [Food](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Food)
