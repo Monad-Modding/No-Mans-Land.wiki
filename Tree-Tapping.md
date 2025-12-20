@@ -7,4 +7,4 @@ When placed on a valid tree, a tap will begin to drip. If a cauldron is placed b
 Maple syrup can be tapped from maple trees, and resin can be tapped from any coniferous tree, like pine or spruce.
 
 ### Mod Compatibility
-Any wood type given the nomansland:coniferous_logs tag can be tapped for resin!
+Any wood type given the "nomansland:coniferous_logs" tag can be tapped for resin!
