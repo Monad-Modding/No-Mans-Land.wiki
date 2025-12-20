@@ -15,10 +15,10 @@
 * [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
 
 ### Animals
-* Deer
-* Goose
-* Moose
-* Tortoise
-* Billhook Bass
+* [Deer]
+* [Goose]
+* [Moose]
+* [Tortoise]
+* [Billhook Bass]
 ### Monsters
 None yet...
