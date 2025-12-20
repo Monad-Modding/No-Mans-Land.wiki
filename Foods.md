@@ -3,7 +3,7 @@ No Man's Land adds a variety of foods, both raw ingredients and crafted meals!
 
 For an extra selection of craftable food items, use No Man's Land alongside the Farmer's Delight mod!
 
-We recommend you use a mod such as JEI, NEI, or EMI to look at recipes ingame! It's very handy.
+We recommend you use a mod such as JEI, NEI, or EMI to look up recipes ingame! It's very handy.
 
 
 ## List of Base Foods
@@ -126,6 +126,16 @@ We recommend you use a mod such as JEI, NEI, or EMI to look at recipes ingame! I
 - Gives 9 hunger points
 - Gives about 18 points of saturation
 - Gives 00:15 seconds of regeneration 1
+
+**Pasta with Pesto:** Cooked in a pot using a pesto bottle, raw pasta, 1 edible mushroom, and is served in a bowl.
+- Gives 14 hunger points
+- Gives about 22 points of saturation
+- Gives 5:00 minutes of nourishment
+
+**Salmon and Pesto Gnocchi:** Cooked in a pot using a pesto bottle, potato, wheat dough, raw salmon slice, and is served in a bowl.
+- Gives 16 hunger points
+- Gives about 22 points of saturation
+- Gives 5:00 minutes of nourishment
 
 
 
