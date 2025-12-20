@@ -27,7 +27,7 @@ SOON TO BE CHANGED. NOT WRITING RN
 * 4 Explosives can be used to craft TNT, replacing the vanilla recipe.
 * Can be redirected if punched or hit by a projectile midair.
 
-**Living Urn**
+**Living Urn:**
 * A throwable urn of mysterious origin.
 * Shatters on collision with a hostile mob, emitting a pacifying cloud.
 * Pacified monsters will no longer attack the player, and will instead attack any un-pacified monsters they can see.
@@ -35,9 +35,9 @@ SOON TO BE CHANGED. NOT WRITING RN
 * If the urn cannot find a monster to pacify, it will return to item form.
 * Can be redirected if punched or hit by a projectile midair.
 
-**Tortoise Shell**
+**Tortoise Shell:**
 
-**Fat Joint**
+**Fat Joint:**
 
 **Ancient Bronze Mask:**
 - Gives 2 armor
