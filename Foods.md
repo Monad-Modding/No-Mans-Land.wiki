@@ -4,7 +4,7 @@ No Man's Land adds a variety of foods, both raw ingredients and crafted meals!
 For an extra selection of craftable food items, use No Man's Land alongside the Farmer's Delight mod!
 
 
-## Base Foods
+## List of Base Foods
 
 **Frog Leg:** Frogs drop 1-2 frog legs on death.
 - Gives 2 hunger points
@@ -93,3 +93,7 @@ For an extra selection of craftable food items, use No Man's Land alongside the 
 
 
 ## Farmer's Delight Compat
+Recipe Changes:
+- Pancakes now crafted with wheat dough, a milk bottle, a maple syrup bottle, and an egg.
+
+
