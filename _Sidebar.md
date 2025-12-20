@@ -8,7 +8,7 @@
 
 ## Blocks & Items
 * [Food](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Food)
-* [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Equipment)
+* [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Equipment)
 * [Functional Blocks](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Functional-Blocks)
 * [Decorative Plants]
 
