@@ -9,12 +9,21 @@ SOON TO BE CHANGED. NOT WRITING RN
 * If the arrow is put out, it can be picked back up as a normal arrow.
 
 **Firebomb:**
-* A simple bomb that can be thrown.
+* A simple bomb that can be thrown and will explode after a short fuse.
 * Damages enemies and knocks them around.
 * Does not destroy blocks.
 * Can be redirected if punched or hit by a projectile midair.
 
 **Ink Bomb**
+* A simple bomb that can be thrown to create an ink cloud after a short fuse.
+* Does very minimal direct damage.
+* Creatures caught in the explosion receive both blindness and slowness 2 for 10 seconds.
+* The ink cloud will linger for a short time, blinding any creature that enters and stays inside of it.
+
+**Explosive**
+* A throwable stick of dynamite that will explode after a short fuse.
+* Breaks blocks and damages entities in a small radius, is less powerful than TNT
+* 4 Explosives can be used to craft TNT, replacing the vanilla recipe.
 
 **Living Urn**
 
