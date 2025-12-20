@@ -23,6 +23,7 @@ SOON TO BE CHANGED. NOT WRITING RN
 
 **Explosive:**
 * A throwable stick of dynamite that will explode after a short fuse.
+* Sticks to walls if it lands on them!
 * Breaks blocks and damages entities in a small radius, is less powerful than TNT
 * 4 Explosives can be used to craft TNT, replacing the vanilla recipe.
 * Can be redirected if punched or hit by a projectile midair.
@@ -35,9 +36,15 @@ SOON TO BE CHANGED. NOT WRITING RN
 * If the urn cannot find a monster to pacify, it will return to item form.
 * Can be redirected if punched or hit by a projectile midair.
 
-**Tortoise Shell:**
-
 **Fat Joint:**
+* If Nirvana is installed, you can craft the Fat Joint, which is the weed equivalent to Explosives in the same way THC is equivalent to TNT.
+* Explodes into a harmless cloud of smoke, giving anything caught in it Peace 5.
+
+**Tortoise Shell:**
+* A defensive chest armor that trades massive defense for a lack of mobility.
+* Provides 4 armor, 3 armor toughness, 20% knockback resistance, and a -30% speed penalty.
+* When worn, acts as a shield that permanently faces behind the player, stopping direct damage from behind.
+* The shell's shield ability can be temporarily disabled using an axe.
 
 **Ancient Bronze Mask:**
 - Gives 2 armor
