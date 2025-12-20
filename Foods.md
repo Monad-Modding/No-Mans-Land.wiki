@@ -59,5 +59,37 @@ For an extra selection of craftable food items, use No Man's Land alongside the 
 - Gives 5 hunger points
 - Gives about 8 points of saturation
 
+**Grilled Mushrooms:** Made by cooking any edible mushroom (Not red ones!)
+- Gives 4 hunger points
+- Gives about 4 points of saturation
+
+**Mashed Potatoes with Mushrooms:** Crafted using 2 baked potatoes, 3 edible mushrooms, and a bowl.
+- Gives 10 hunger points
+- Gives about 18 points of saturation
+
+**Trail Mix:** Crafted using walnuts, pine nuts, and pumpkin seeds.
+- Gives 4 hunger points
+- Gives about 4 points of saturation
+
+**Syruped Pear:** Crafted using a pear and maple syrup bottle.
+- Gives 6 hunger points
+- Gives about 5 points of saturation
+
+**Honeyed Apple:** Crafted using an apple and honey bottle.
+- Gives 7 hunger points
+- Gives about 7 points of saturation
+
+**Pancake:** Crafted using wheat, an egg, and a maple syrup bottle.
+- Gives 8 hunger points
+- Gives about 8 points of saturation
+
+**Maple Tart:** Crafted using a maple syrup bottle, wheat, and an egg.
+- Gives 7 hunger points
+- Gives about 7 points of saturation
+
+**Sweet Tart:** Crafted using sweet berries, pine nuts, wheat, and an egg.
+- Gives 6 hunger points
+- Gives about 6 points of saturation
+
 
 ## Farmer's Delight Compat
