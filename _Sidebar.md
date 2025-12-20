@@ -11,7 +11,7 @@
 * [Plants]
 
 ## Mobs
-* [Vanilla Mob Changes]
+* [Vanilla Mob Changes](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Vanilla-Mob-Changes)
 * [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
 
 ### Animals
