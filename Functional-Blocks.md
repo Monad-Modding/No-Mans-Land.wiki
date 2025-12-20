@@ -28,4 +28,11 @@ The protected radius increases depending on how many effigies are placed on a si
 
 ### Spike Trap:
 
+A simple metal plate covered in sharp spikes.
+* Passively hurts any creature that stands inside the spikes.
+* Can be powered with redstone to retract the spikes.
+* If the spikes are unpowered and emerge while an entity is within range it will stab it for massive damage.
+* If the spikes are pushed into an entity with a piston it will be stabbed for massive damage
+* If an entity falls onto spikes, it will greatly increase fall damage similarly to pointed dripstone.
+
 ### Monster Anchor:
