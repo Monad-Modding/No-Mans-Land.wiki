@@ -22,7 +22,8 @@ The main two uses of a tap are moving fluids between cauldrons and in [Tree Tapp
 
 A simple wooden figure of mysterious origin...
 
-Blocks hostile mob spawns in a radius around itself. Also stops hostile mobs from passively pathfinding towards it. This means that they CAN still chase you into the radius, but will not wander into it of their own volition while meandering aimlessly.
+* Blocks hostile mob spawns in a radius around itself. 
+* Stops hostile mobs from passively pathfinding towards it. This means that they CAN still chase you into the radius, but will not wander into it of their own volition while meandering aimlessly.
 
 The protected radius increases depending on how many effigies are placed on a single block.
 
