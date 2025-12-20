@@ -1,15 +1,5 @@
-# New Equipment
+# Equipment
 
-## Utility
-Wooden Scaffolding
-
-Tap
-
-Warding Effigy
-
-Spike Trap
-
-## Combat
 Resin Oil Bottle
 
 Incendiary Arrow
