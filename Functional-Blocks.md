@@ -32,7 +32,7 @@ A simple wooden figure of mysterious origin...
 
 ### Spike Trap:
 
-A simple metal plate covered in sharp spikes.
+An iron plate covered in sharp spikes.
 * Passively hurts any creature that stands inside the spikes.
 * Can be powered with redstone to retract the spikes.
 * If the spikes are unpowered and emerge while an entity is within range it will stab it for massive damage.
