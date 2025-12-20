@@ -93,7 +93,22 @@ For an extra selection of craftable food items, use No Man's Land alongside the 
 
 
 ## Farmer's Delight Compat
-Recipe Changes:
+### **Recipe Changes:**
 - Pancakes now crafted with wheat dough, a milk bottle, a maple syrup bottle, and an egg.
+
+### List of New Foods
+
+**Fruit Cake:** Crafted using 3 wheat, 2 milk, an egg, a pear, sweet berry, and apple.
+- Can be sliced into 7 fruit cake slices using a knife.
+- 1 slice gives 3 hunger points
+- 1 slice gives about 3 points of saturation
+- 1 slice gives 8 seconds of Regeneration 1
+
+**Pear Cobbler:** Crafted using a pear, walnuts, egg, and wheat.
+- Can be sliced into 4 pear cobbler slices using a knife.
+- 1 slice gives 3 hunger points
+- 1 slice gives about 1 point of saturation
+- 1 slice gives 30 seconds of speed 1
+
 
 
