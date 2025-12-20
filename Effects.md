@@ -10,3 +10,10 @@ When Flammable, entities become slippery and have visible dripping oil particles
 - Any flammable entities within the same range will immediately ignite. 
 
 The effect is depleted 2x faster when standing in water and 4x faster when completely submerged. 
+
+
+
+## Pacified
+<br>
+
+WIP
