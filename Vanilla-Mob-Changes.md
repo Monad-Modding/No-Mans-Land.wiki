@@ -5,7 +5,7 @@ If you want a list of all the model changes and texture variants made using Mixe
 
 ### Frogs:
 * Now drop 1-2 frog legs.
-* New frog variant that spawns in mud beach and mushroom fields biomes.
+* New "mud" frog variant that spawns in the mud beach and mushroom fields biomes.
 * New variant gives vermilion froglights.
 
 ### Goats:
