@@ -13,3 +13,5 @@ Paths can be made by flattening any of the corresponding blocks with a shovel:
 - Red Sand
 - Snow
 - Snowy Grass
+
+Each of these blocks have their own corresponding path type, which will fit far better with the surrounding area and allows for easy aesthetic path making!
