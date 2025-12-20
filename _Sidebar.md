@@ -7,7 +7,7 @@
 ## Mobs
 * [Vanilla Mob Changes]
 * [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
-* [List of Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants#currently-this-is-our-list-of-variants)
+
 ### Animals
 * Deer
 * Goose
@@ -22,7 +22,3 @@ None yet...
 * [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Equipment)
 * [Functional Blocks](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Functional-Blocks)
 * [Plants]
-
-## [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
-* [List of Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants#currently-this-is-our-list-of-variants)
-
