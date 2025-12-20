@@ -3,7 +3,7 @@ For more information, visit its **[wiki](https://modrinth.com/mod/mixed-litter)*
 
 As such, we add variants for a lot of vanilla mobs with the addition of new variant types for our mobs.
 
-## List of Current Variants ::
+## List of Current Variants :
 Mob Variants and where they spawn are determined by set biome tags and biomes, listed below each mob. Variants without any set conditions are referred to as **Default Variants**, and are listed before variants with specific conditions. 
 
 ### Bee
