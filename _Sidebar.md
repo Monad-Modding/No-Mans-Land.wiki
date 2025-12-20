@@ -5,3 +5,4 @@
 
 ### [Blocks & Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Blocks-&-Items)
 * [Food Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Foods)
+* [Equipment]
