@@ -7,3 +7,4 @@
 * [Food Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Foods)
 * [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Equipment)
 * [Functional Blocks](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Functional-Blocks)
+* [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
