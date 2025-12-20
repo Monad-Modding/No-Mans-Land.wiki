@@ -7,7 +7,13 @@
 ## Mobs
 * [Vanilla Mob Changes]
 ### Animals
+* Deer
+* Goose
+* Moose
+* Tortoise
+* Billhook Bass
 ### Monsters
+None yet...
 
 ## Blocks & Items
 * [Food Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Foods)
