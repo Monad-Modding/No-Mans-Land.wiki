@@ -16,7 +16,7 @@ Also comes in soul flavor.
 
 A simple tap that empties fluid from whatever it is placed on and drains it into whatever is below it!
 
-The main two uses of a tap are moving fluids between cauldrons and in [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
+The main two uses of a tap are moving fluids between cauldrons and in [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping).
 
 ### Warding Effigy:
 
