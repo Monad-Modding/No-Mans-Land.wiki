@@ -4,6 +4,7 @@
 * [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 * [Fruit Trees](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Fruit-Trees)
 * [New Path Types](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Path-Types)
+* [Effects](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Effects)
 
 ## Blocks & Items
 * [Food](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Food)
