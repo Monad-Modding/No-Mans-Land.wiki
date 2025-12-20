@@ -11,6 +11,6 @@ If you want a list of all the model changes and texture variants made using Mixe
 ### Goats:
 * Now drop 1-2 raw mutton.
 
-### Horses Donkeys, and Mules:
+### Horses, Donkeys, and Mules:
 * Horses and mules now drop 0-2 raw horse.
 * Donkeys now drop 0-1 raw horse.
