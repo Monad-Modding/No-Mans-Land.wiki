@@ -1,15 +1,19 @@
 # Functional Blocks
 
-Wooden Scaffolding
-- Slightly weaker scaffolding
+**Wooden Scaffolding:**
+A weaker, more expensive, and more aesthetically pleasing counterpart to vanilla scaffolding.
 
-Sconce Torch
-- Torch but slightly brighter
-- Looks pretty
+Can't reach quite as far without support as bamboo scaffolding, but is far easier to get early game.
 
-Warding Effigy
+**Sconce Torch:**
+An aesthetic counterpart to torches which glows slightly brighter. Mostly just a decorative choice!
 
-Tap
+**Warding Effigy:**
+
+**Tap:**
+A simple tap that empties fluid from whatever it is placed on and drains it into whatever is below it!
+
+The main two uses of a tap are moving fluids between cauldrons and in [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 
 Spike Trap
 
