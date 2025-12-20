@@ -4,7 +4,7 @@
 * [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 * [New Path Types]
 
-### [Mobs]
+### Mobs
 * [Animals]
 * [Monsters]
 
