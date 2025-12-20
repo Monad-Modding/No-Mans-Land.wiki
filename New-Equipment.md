@@ -19,11 +19,13 @@ SOON TO BE CHANGED. NOT WRITING RN
 * Does very minimal direct damage.
 * Creatures caught in the explosion receive both blindness and slowness 2 for 10 seconds.
 * The ink cloud will linger for a short time, blinding any creature that enters and stays inside of it.
+* Can be redirected if punched or hit by a projectile midair.
 
 **Explosive:**
 * A throwable stick of dynamite that will explode after a short fuse.
 * Breaks blocks and damages entities in a small radius, is less powerful than TNT
 * 4 Explosives can be used to craft TNT, replacing the vanilla recipe.
+* Can be redirected if punched or hit by a projectile midair.
 
 **Living Urn**
 * A throwable urn of mysterious origin.
@@ -31,6 +33,7 @@ SOON TO BE CHANGED. NOT WRITING RN
 * Pacified monsters will no longer attack the player, and will instead attack any un-pacified monsters they can see.
 * If you miss your throw, the urn will not shatter, and will instead attempt to throw itself at any nearby monster.
 * If the urn cannot find a monster to pacify, it will return to item form.
+* Can be redirected if punched or hit by a projectile midair.
 
 **Tortoise Shell**
 
