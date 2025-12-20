@@ -30,7 +30,7 @@ SOON TO BE CHANGED. NOT WRITING RN
 * Shatters on collision with a hostile mob, emitting a pacifying cloud.
 * Pacified monsters will no longer attack the player, and will instead attack any un-pacified monsters they can see.
 * If you miss your throw, the urn will not shatter, and will instead attempt to throw itself at any nearby monster.
-* If the urn cannot find a monster to pacify, it will disappointedly return to item form.
+* If the urn cannot find a monster to pacify, it will return to item form.
 
 **Tortoise Shell**
 
