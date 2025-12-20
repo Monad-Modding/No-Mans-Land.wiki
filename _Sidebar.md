@@ -1,6 +1,6 @@
 ## [Home](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki)
 
-### [Mechanics]
+### New Mechanics
 * [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 * [New Path Types]
 
@@ -8,7 +8,7 @@
 * [Animals]
 * [Monsters]
 
-### [Blocks & Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Blocks-&-Items)
+### Blocks & Items
 * [Food Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Foods)
 * [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Equipment)
 * [Functional Blocks](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Functional-Blocks)
