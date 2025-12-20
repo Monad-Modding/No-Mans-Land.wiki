@@ -24,8 +24,7 @@ A simple wooden figure of mysterious origin...
 
 * Blocks hostile mob spawns in a radius around itself. 
 * Stops hostile mobs from passively pathfinding towards it. This means that they CAN still chase you into the radius, but will not wander into it of their own volition while meandering aimlessly.
-* The protected radius increases depending on how many effigies are placed on a single block.
-* The radiuses are:
+* The protected radius increases depending on how many effigies are placed on a single block. The radius based on the effigies on a block are:
 * 1 -> 24 blocks
 * 2 -> 44 blocks
 * 3 -> 60 blocks
