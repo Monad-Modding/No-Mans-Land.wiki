@@ -1,18 +1,26 @@
 # Equipment
 
-Resin Oil Bottle
+**Resin Oil Bottle:**
+SOON TO BE CHANGED. NOT WRITING RN
 
-Incendiary Arrow
+**Incendiary Arrow:**
 
-Firebomb
+* Incendiary arrows will set whatever they hit on fire. Lighting a flame where they land, or lighting an entity on fire if hit.
+* If the arrow is put out, it can be picked back up as a normal arrow.
 
-Ink Bomb
+**Firebomb:**
+* A simple bomb that can be thrown.
+* Damages enemies and knocks them around.
+* Does not destroy blocks.
+* Can be redirected if punched or hit by a projectile midair.
 
-Living Urn
+**Ink Bomb**
 
-Tortoise Shell
+**Living Urn**
 
-Fat Joint
+**Tortoise Shell**
+
+**Fat Joint**
 
 **Ancient Bronze Mask:**
 - Gives 2 armor
