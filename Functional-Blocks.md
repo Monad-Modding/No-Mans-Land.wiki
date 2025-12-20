@@ -12,14 +12,14 @@ An aesthetic counterpart to torches which glows slightly brighter. Mostly just a
 
 Also comes in soul flavor.
 
-### Warding Effigy:
-
 ### Tap:
 
 A simple tap that empties fluid from whatever it is placed on and drains it into whatever is below it!
 
 The main two uses of a tap are moving fluids between cauldrons and in [Tree Tapping](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Tree-Tapping)
 
-Spike Trap
+### Warding Effigy:
 
-Monster Anchor
+### Spike Trap:
+
+### Monster Anchor:
