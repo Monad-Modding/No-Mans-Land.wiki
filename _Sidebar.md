@@ -2,3 +2,6 @@
 
 ### [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
 * [List of Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants#currently-this-is-our-list-of-variants)
+
+### [Blocks & Items]
+* Food Items
