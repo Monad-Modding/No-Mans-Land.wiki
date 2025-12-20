@@ -5,5 +5,7 @@ Fruit trees are trees that can grow dangling fruit under their leaves! There is 
 Propagating fruit trees is a slow process. By planting saplings of the same type near a fruit tree, it increases the chance of them growing into a fruit tree themselves. Go grow an orchard! You don't need that many trees to get a LOT of fruit.
 
 The current two fruits and the trees they can grow from are:
+
 Apples --> Oak Trees
+
 Pears --> Autumnal Oak Trees
