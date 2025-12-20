@@ -1,4 +1,4 @@
-# Food Items
+# Foods
 No Man's Land adds a variety of foods, both raw ingredients and crafted meals!
 
 For an extra selection of craftable food items, use No Man's Land alongside the Farmer's Delight mod!
