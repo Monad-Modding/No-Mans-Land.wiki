@@ -96,7 +96,12 @@ For an extra selection of craftable food items, use No Man's Land alongside the 
 ### **Recipe Changes:**
 - Pancakes now crafted with wheat dough, a milk bottle, a maple syrup bottle, and an egg.
 
-### List of New Foods
+### List of New Foods:
+
+**Pesto Bottle:** Crafted using a bottle, 2 pine nuts, 1 milk bucket, and a fern.
+- If Brewin' and Chewin' is installed, it uses a flaxen cheese wedge instead of milk.
+- Gives 3 hunger points
+- Gives about 7 points of saturation
 
 **Fruit Cake:** Crafted using 3 wheat, 2 milk, an egg, a pear, sweet berry, and apple.
 - Can be sliced into 7 fruit cake slices using a knife.
@@ -109,6 +114,18 @@ For an extra selection of craftable food items, use No Man's Land alongside the 
 - 1 slice gives 3 hunger points
 - 1 slice gives about 1 point of saturation
 - 1 slice gives 30 seconds of speed 1
+
+**Seared Venison:** Crafted using a bowl, 2 edible mushrooms, an onion, carrot, baked potato, and cooked venison.
+- Gives 12 hunger points
+- Gives about 22 points of saturation
+- Gives 3:00 minutes of nourishment
+
+**Pear Juice:** Cooked in a pot using 2 pears, 1 sugar, and served in a glass bottle.
+- Gives 9 hunger points
+- Gives about 18 points of saturation
+- Gives 00:15 seconds of regeneration 1
+
+
 
 
 
