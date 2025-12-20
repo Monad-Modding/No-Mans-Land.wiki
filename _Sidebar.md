@@ -6,6 +6,8 @@
 
 ## Mobs
 * [Vanilla Mob Changes]
+* [Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants)
+* [List of Mob Variants](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Mob-Variants#currently-this-is-our-list-of-variants)
 ### Animals
 * Deer
 * Goose
