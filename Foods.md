@@ -106,12 +106,14 @@ We recommend you use a mod such as JEI, NEI, or EMI to look up recipes ingame! I
 - Gives about 7 points of saturation
 
 **Fruit Cake:** Crafted using 3 wheat, 2 milk, an egg, a pear, sweet berry, and apple.
+- Can be placed and eaten like a cake.
 - Can be sliced into 7 fruit cake slices using a knife.
 - 1 slice gives 3 hunger points
 - 1 slice gives about 3 points of saturation
 - 1 slice gives 8 seconds of Regeneration 1
 
 **Pear Cobbler:** Crafted using a pear, walnuts, egg, and wheat.
+- Can be placed and eaten like a pie.
 - Can be sliced into 4 pear cobbler slices using a knife.
 - 1 slice gives 3 hunger points
 - 1 slice gives about 1 point of saturation
@@ -137,7 +139,17 @@ We recommend you use a mod such as JEI, NEI, or EMI to look up recipes ingame! I
 - Gives about 22 points of saturation
 - Gives 5:00 minutes of nourishment
 
+**Stallion Strips:** A placeable feast cooked in a pot using a pesto bottle, 2 raw horse, a carrot, an onion, and is served in a bowl.
+- Can be placed like other FD feasts, servings can be taken with an empty hand to receive 1 stallion strip.
+- 1 stallion strip gives 10 hunger points
+- 1 stallion strip gives about 16 points of saturation
 
+**Pot of Witch Stew:** A placeable feast cooked in a pot using raw billhook bass, a frog leg, duckweed, a brown mushroom, an onion, and served in a cauldron.
+- Can be placed like other FD feasts, servings can be taken with a bowl to receive 1 witch stew.
+- 1 witch stew gives 8 hunger points
+- 1 witch stew gives about 16 points of saturation
+- Gives 3:00 minutes of comfort
+- Sometimes gives 00:10 seconds of nausea 
 
 
 
