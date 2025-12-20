@@ -7,6 +7,7 @@
 ### Mobs
 * [Animals]
 * [Monsters]
+* [Vanilla Mob Changes]
 
 ### Blocks & Items
 * [Food Items](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Foods)
