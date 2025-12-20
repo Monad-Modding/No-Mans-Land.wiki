@@ -9,7 +9,7 @@
 * [Food](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Food)
 * [Equipment](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/New-Equipment)
 * [Functional Blocks](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Functional-Blocks)
-* [Plants]
+* [Decorative Plants]
 
 ## Mobs
 * [Vanilla Mob Changes](https://github.com/Alchemists-Of-Yore/No-Mans-Land/wiki/Vanilla-Mob-Changes)
