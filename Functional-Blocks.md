@@ -42,7 +42,7 @@ An iron plate covered in sharp spikes.
 ### Monster Anchor:
 
 A malevolent cage that stops nearby monsters from dying.
-* Any monster in the radius will not drop anything on death, instead melting into a puddle of red sludge.
+* Any monster in the radius will not drop anything on death, instead melting into a pile of ash.
 * Once a monster dies nearby, the monster anchor will light up with red fire, and after a slight delay, resummon the slain monster where it was killed.
 * The only way to stop monsters from being revived by the anchor is to either break it or lure them out of its active radius.
 * The anchor will not respawn passive mobs.
